@@ -18,7 +18,7 @@ The [browser preview](docs/preview.html) uses fictional data only; it does not v
 
 - MagicMirror² running Node.js 22 or later, with internet access.
 - A Verisure account for the Nordic Verisure service, including Danish installations. Services in other countries may use a different API.
-- The unofficial [node-verisure](https://github.com/ptz0n/node-verisure) library provides access to Verisure's cloud API without web scraping. This module is not affiliated with Verisure. Changes to the service may require updates.
+- The unofficial `node-verisure` library provides access to Verisure's cloud API without web scraping. This module is not affiliated with Verisure. Changes to the service may require updates.
 
 ## Installation
 
@@ -126,3 +126,7 @@ Frontend regression coverage checks that startup, data updates and errors preser
 ## License
 
 MIT. See [LICENSE](LICENSE) for license terms and attribution.
+
+## Credits
+
+This module uses [node-verisure](https://github.com/ptz0n/node-verisure) by ptz0n for cloud access.
